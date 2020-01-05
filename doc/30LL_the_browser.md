@@ -1,6 +1,29 @@
 ## the "browser"
 
-If neither a markdown file or the `--add` option is used when `linklord` is invoked it will instead display a menu with the links in **LINKLORD_DIR**, it will also list all categories (files). If the three files mentioned in this document so far exists in **LINKLORD_DIR**, the list would look something like this:  
+If neither a markdown file or the `--add` option is used when `linklord` is invoked it will instead display a menu with the links in **LINKLORD_DIR**, 
+it will also list all categories (files).  
+
+If the following three files exist in **LINKLORD_DIR**:   
+```
+- `LINKLORD_DIR/`
+    - `subdir/`
+        - `file2`  
+          [title4]: URL-1
+          [title2]: URL-A
+          [title5]: URL-C
+
+    - `file1`
+      [title1]: URL-1
+      [title2]: URL-A
+      [title3]: URL-1
+
+    - 'budlabs'
+      [github]: https://github.com/budlabs
+      [youtube]: https://youtube.com/c/dubbeltumme
+      [MyTitle]: URL-D
+```
+
+the list would look something like this:  
 
 ```
 L github
