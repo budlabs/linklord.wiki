@@ -39,3 +39,6 @@ This title is valid and the file `LINKLORD_DIR/budlabs` will now look like this:
 ```
 
 Since *MyTitle* is in the example markdown file ([linklord wiki - append links]), it would get appended together with *youtube* to the end of the file if we would execute `linklord article.md` again.
+
+[linklord was here]: #
+[linklord wiki - append links]: https://github.com/budlabs/linklord/wiki/50LL_append_links
