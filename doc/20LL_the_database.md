@@ -1,8 +1,8 @@
 ## the "database"
 
-`linklord` searches for links in all files that are not prefixed with a `.` in **LINKLORD_DIR** (*defaults to `XDG_CONFIG_HOME/linklord`, but can be set with environment variable or the commandline option `-d DIR`*). The links should be stored in markdown format like this:  
+`linklord` searches for links in all files that are not prefixed with a `.` in **LINKLORD_LINKS_DIR**. The links are stored in markdown format like this:  
 
-**LINKLORD_DIR/**file1  
+**LINKLORD_DIR**/file1  
 ```
 [title1]: URL-1
 [title2]: URL-A
@@ -24,21 +24,16 @@ By using the command line option `--add URL` with `linklord` a verification of t
 > title for URL-D:
 
 lets say we enter "title1".
-Now a prompt for **category** will get displayed together with a list of all **categories** (*i.e files in LINKLORD_DIR*).
+Now a prompt for **category** will get displayed together with a list of all **categories** (*i.e files in LINKLORD_LINKS_DIR*).
 We can select one of the entries in the list or enter the name for a new category.
-if we assume the file `budlabs` ([linklord wiki - append links]) exist, and we select that.
+if we assume the file `budlabs` exist, and we select that.
 We would first get an error message since that already exist with a different URL.
 A new prompt to re-enter the title, will be shown lets enter "MyTitle". 
 The category will be the same so no need to enter that twice.
-This title is valid and the file `LINKLORD_DIR/budlabs` will now look like this:
+This title is valid and the file `LINKLORD_LINKS_DIR/budlabs` will now look like this:
 
 ```
 [github]: https://github.com/budlabs
 [youtube]: https://youtube.com/c/dubbeltumme
 [MyTitle]: URL-D
 ```
-
-Since *MyTitle* is in the example markdown file ([linklord wiki - append links]), it would get appended together with *youtube* to the end of the file if we would execute `linklord article.md` again.
-
-[linklord was here]: #
-[linklord wiki - append links]: https://github.com/budlabs/linklord/wiki/50LL_append_links

@@ -1,6 +1,6 @@
 When a markdown file (*a file with either **md** or **markdown***) is passed as an argument to `linklord`, that markdown file will get searched for declared but not referenced markdown links. If those references is found in the file based database they will get appended to the markdown file.  
 
-**LINKLORD_DIR**/budlabs  
+**LINKLORD_LINKS_DIR**/budlabs  
 ```
 [github]: https://github.com/budlabs
 [youtube]: https://youtube.com/c/dubbeltumme
@@ -59,4 +59,4 @@ reference so that will get searched for.
 [youtube]: https://youtube.com/c/dubbeltumme
 ```
 
-The reference `[linklord was here]` is inserted for indicating what has been automatically appended, everything below this line will get overwritten by **linklord** every time this document is processed. The string **linklord was here**, can be changed by setting the `_spliton` variable in [LINKLORD_SETTINGS][linklord wiki - configuring]
+The reference `[linklord was here]` is inserted for indicating what has been automatically appended, everything below this line will get overwritten by **linklord** every time this document is processed. The string **linklord was here**, can be changed by setting the `_spliton` variable in `LINKLORD_SETTINGS_DIR/settings`

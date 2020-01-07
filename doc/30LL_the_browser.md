@@ -1,9 +1,9 @@
 ## the "browser"
 
-If neither a markdown file or the `--add` option is used when `linklord` is invoked it will instead display a menu with the links in **LINKLORD_DIR**, 
+If neither a markdown file or the `--add` option is used when `linklord` is invoked it will instead display a menu with the links in **LINKLORD_LINKS_DIR**, 
 it will also list all categories (files).  
 
-If the following three files exist in **LINKLORD_DIR**:   
+If the following three files exist in **LINKLORD_LINKS_DIR**:   
 ```
 - `LINKLORD_DIR/`
     - `subdir/`
