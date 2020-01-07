@@ -1,4 +1,4 @@
-# linklord - a markdown flavored bookmarks manager 
+# linklord - a markdown flavored bookmark manager 
 
 OPTIONS
 -------
