@@ -1,11 +1,5 @@
 # linklord - a markdown flavored bookmarks manager 
 
-USAGE
------
-
-INCHAIN
-
-
 OPTIONS
 -------
 
