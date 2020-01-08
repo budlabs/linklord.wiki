@@ -1,6 +1,6 @@
 ## environment variables
 
-#### LINKLORD_SETTINS_DIR
+#### LINKLORD_SETTINGS_DIR
 Path to where linklord store its configuration and log files (`settings`,`actions`,`.history-l`,`.history-a`,`history-c`,`.log`). Defaults to `XDG_CONFIG_HOME/.config/linklord`, and can be overridden with the command line option `--settings-dir|-s`. 
 
 #### LINKLORD_LINKS_DIR
@@ -21,7 +21,7 @@ Every time `linklord` is executed the `LINKLORD_SETTINGS_DIR/settings` will get 
 
 _history_size=5
 _spliton="linklord was here"
-_char_blacklist="[]<'"
+_char_blacklist="][<'"
 _prefixlink=" " 
 _prefixfile=" " 
 _prefixfolder=" "
@@ -34,7 +34,7 @@ _menu_add_category=(dmenu -p "store in category: ")
 ```
 
 ### `_history_size`
-How many selected links to remember, these will be listed before other links, files and directories.
+How many selected links to remember, these will be listed before other links, files and directories. If value is `0`, no limit will be used.
 
 ### `_spliton`
 String used to indicate where `linklord` has appended links to a markdown document.

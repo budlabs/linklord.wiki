@@ -2,7 +2,7 @@
 
 If neither a markdown file or the `--add` option is used when `linklord` is invoked it will instead display a menu with the links in **LINKLORD_LINKS_DIR**, 
 it will also list all categories (files).  
-
+[budlabs github]
 If the following three files exist in **LINKLORD_LINKS_DIR**:   
 ```
 - `LINKLORD_DIR/`
@@ -41,3 +41,6 @@ D subdir
 (`L` == link, `F` == file, `D` == directory)  
 
 notice that no links from **subdir/file2** is included and that the directory name (**subdir**) is. If a file is selected, a new list with only the links in that file will get listed. If a directory is selected all files, links and directories within the selected directory will get listed.
+
+[linklord was here]: #
+[budlabs github]: https://github.com/budlabs
